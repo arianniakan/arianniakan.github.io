@@ -1124,17 +1124,16 @@ body {
 .contents-item {
   --cat: var(--ink);
   background: var(--bg-raised);
-  border: none;
-  border-left: 10px solid var(--cat);
-  margin-bottom: 18px;
+  border: 3px solid var(--ink);
+  margin: 0 8px 24px 0;
   padding: 16px 18px;
-  box-shadow: 4px 4px 0 rgba(22, 18, 14, 0.14);
+  box-shadow: 6px 6px 0 var(--cat);
   transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
 .contents-item:hover {
   background: var(--bg-raised);
   transform: translate(-2px, -2px);
-  box-shadow: 6px 6px 0 rgba(22, 18, 14, 0.22);
+  box-shadow: 8px 8px 0 var(--cat);
 }
 .contents-item[href="#research"] { --cat: var(--c-blue); }
 .contents-item[href="#play"] { --cat: var(--c-red); }
@@ -1464,3 +1463,4 @@ body {
 @media (max-width: 520px) {
   .hero .eyebrow { font-size: 0.5rem; padding: 7px 10px 5px; }
 }
+.letter-drop::first-letter { float: none; font-size: inherit; font-family: inherit; font-weight: inherit; line-height: inherit; padding: 0; color: inherit; }
