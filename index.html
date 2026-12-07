@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Jost:ital,wght@0,500;0,700;0,800;1,500;1,700;1,800&family=Press+Start+2P&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=9">
+<link rel="stylesheet" href="css/style.css?v=10">
 </head>
 <body>
 
@@ -78,12 +78,12 @@
     <a href="#research" class="contents-item" data-nav>
       <span class="contents-num">01</span>
       <span class="contents-label">Research</span>
-      <span class="contents-page">Time perception, game studies tools</span>
+      <span class="contents-page">Time perception, Steam review studies</span>
     </a>
     <a href="#play" class="contents-item" data-nav>
       <span class="contents-num">02</span>
       <span class="contents-label">Games</span>
-      <span class="contents-page">Shipped games, MA in game design</span>
+      <span class="contents-page">Games, MA in game design</span>
     </a>
     <a href="#teaching" class="contents-item" data-nav>
       <span class="contents-num">03</span>
@@ -110,7 +110,7 @@
   <!-- EDITOR'S NOTE -->
   <section class="letter">
     <div class="letter-rule"></div>
-    <p class="letter-drop">I'm a game design master's student working toward a PhD in games research. My research background is in time perception and cognitive neuroscience, and my earlier training is in Electrical Engineering. On this site you'll find my research, my games, my teaching and supervision experience, and my software projects.</p>
+    <p class="letter-drop">I'm a game design master's student working toward a PhD in games research. My research background is in time perception and cognitive neuroscience, and my earlier training is in Electrical Engineering. Right now I'm working on my master's thesis, which analyses how players describe relatedness in single-player games, and on a study of Elden Ring player reviews. On this site you'll find my research, my games, my teaching and supervision experience, and my software projects.</p>
   </section>
 
   <!-- RESEARCH -->
@@ -118,7 +118,34 @@
     <div class="section-head">
       <span class="section-num">01</span>
       <h2 class="section-title">Research</h2>
-      <p class="section-sub">Time perception research, a qualitative coding tool for game studies, and earlier computational neuroscience projects.</p>
+      <p class="section-sub">Current studies of Steam player reviews, earlier time perception research, a qualitative coding tool, and computational neuroscience projects.</p>
+    </div>
+
+    <div class="side-projects" style="margin-top:0; margin-bottom: 8px;">
+      <h4>Current research</h4>
+    </div>
+
+    <ul class="dispatch-list">
+      <li class="dispatch">
+        <div class="dispatch-when">In progress</div>
+        <div class="dispatch-body">
+          <h3>Master's Thesis: Relatedness in Single-Player Games</h3>
+          <p class="dispatch-org">Bahçeşehir University — advisor: <a href="https://www.linkedin.com/in/%C3%A7ak%C4%B1r-aker-29612349/" target="_blank" rel="noopener">Çakır Aker</a></p>
+          <p>A content analysis of Steam reviews of three single-player games, looking at how players describe relatedness. Coding is deductive, based on the three sources of relatedness in Tyack and Wyeth (2017): virtual characters, culture, and the videogame itself. The games were chosen from 36 candidates released between 2014 and 2026 using a checklist of the design elements in that framework: Coffee Talk (virtual characters), Warhammer 40,000: Boltgun (culture) and Baba Is You (the videogame itself). Annotation of the full review set is done by an LLM following Törnberg's (2024) best practices; its agreement with human coding is checked with Cohen's kappa on a development set and a held-out validation set.</p>
+        </div>
+      </li>
+      <li class="dispatch">
+        <div class="dispatch-when">In progress</div>
+        <div class="dispatch-body">
+          <h3>What Makes Souls-like Games Engaging? An LLM-Assisted Analysis of Elden Ring Player Reviews</h3>
+          <p class="dispatch-org">Publication supervisor: <a href="https://www.linkedin.com/in/barbarosbostan/" target="_blank" rel="noopener">Barbaros Bostan</a></p>
+          <p>A study of why players keep returning to a game that often frustrates them, using Steam reviews of Elden Ring. A codebook with topic, experience and design codes is applied by an LLM. The experience codes follow the three mechanisms of Fan's (2026) theory of "ordeal pleasure": getting better through fair challenge, accepting suffering now for growth later, and shared meaning-making. The codebook also draws on Petralito et al. (2017) on positive experiences of avatar death. LLM coding is checked against human coding on a separate validation set before it is applied to the full dataset. Frustrated and quitting players are included, so the study can look at when difficulty stops being worth it as well as when it is rewarding.</p>
+        </div>
+      </li>
+    </ul>
+
+    <div class="side-projects" style="margin-top:8px; margin-bottom: 8px;">
+      <h4>Earlier research</h4>
     </div>
 
     <ul class="dispatch-list">
@@ -171,7 +198,31 @@
     <button type="button" class="press-start-btn" id="pressStartBtn">▶ Press Start</button>
 
     <div class="side-projects" style="margin-top:0; margin-bottom: 44px;">
-      <h4>Shipped games</h4>
+      <h4>Games</h4>
+
+      <div class="game-card game-card--art">
+        <figure class="box-art box-art--shot">
+          <img src="assets/lonely-1.jpg" alt="Lonely title screen: the word Lonely in coloured pixel letters on a dark starfield, surrounded by textured pixel-art shapes" width="792" height="629" loading="lazy">
+        </figure>
+        <div class="game-card-body">
+        <div class="game-card-head">
+          <h3>Lonely</h3>
+          <ul class="game-tags">
+            <li>Solo Project</li>
+            <li>~10 min</li>
+            <li>LÖVE · Lua</li>
+          </ul>
+        </div>
+        <p class="game-pitch">A short pixel-art game about loneliness: the gap between what's inside you and what other people receive from you.</p>
+        <ul class="game-points">
+          <li>You start out unable to connect — what you send arrives in other people as something mostly themselves. Stillness and time alone build your true shape, and after that connecting begins to work.</li>
+          <li>Made in LÖVE in the PICO-8 palette, with all of its music and sound generated in code.</li>
+        </ul>
+        <div class="feature-links">
+          <span class="link-disabled" aria-disabled="true" title="The itch.io page isn't ready yet">Play in browser — coming soon</span>
+        </div>
+        </div>
+      </div>
 
       <div class="game-card game-card--art">
         <figure class="box-art">
@@ -227,7 +278,7 @@
         <div class="dispatch-when">Oct 2025 – Present</div>
         <div class="dispatch-body">
           <h3>Master's in Game Design</h3>
-          <p class="dispatch-org">Bahçeşehir University, Istanbul</p>
+          <p class="dispatch-org">Bahçeşehir University, Istanbul — thesis advisor: <a href="https://www.linkedin.com/in/%C3%A7ak%C4%B1r-aker-29612349/" target="_blank" rel="noopener">Çakır Aker</a></p>
         </div>
       </li>
       <li class="dispatch">
@@ -388,7 +439,7 @@
       </div>
       <div class="index-col">
         <h4>Languages</h4>
-        <p>Persian — native · English — fluent (TOEFL 114: R30 / L30 / S28 / W26) · French — beginner</p>
+        <p>Persian — native · English — fluent (TOEFL 114: R30 / L30 / S28 / W26)</p>
       </div>
       <div class="index-col">
         <h4>Education</h4>

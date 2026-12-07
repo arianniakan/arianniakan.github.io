@@ -33,18 +33,18 @@
     color: var(--ink);
     font-family: var(--sans);
     font-size: 8.4pt;
-    line-height: 1.42;
+    line-height: 1.36;
     -webkit-font-smoothing: antialiased;
   }
 
-  .page { position: relative; width: 210mm; height: 297mm; padding: 16mm 15mm 11mm; display: flex; flex-direction: column; }
+  .page { position: relative; width: 210mm; height: 297mm; padding: 14mm 15mm 9mm; display: flex; flex-direction: column; }
 
   a { color: inherit; text-decoration: none; }
 
   .page::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4.5mm; background: var(--stripes); }
 
   /* ---------- Header ---------- */
-  header { margin-bottom: 4.5mm; }
+  header { margin-bottom: 3.5mm; }
 
   .eyebrow {
     font-family: var(--mono);
@@ -75,14 +75,14 @@
     font-weight: 500;
     font-size: 11pt;
     color: var(--ink-soft);
-    max-width: 145mm;
-    margin-bottom: 3mm;
+    max-width: 180mm;
+    margin-bottom: 2mm;
   }
 
   .meta {
     font-size: 7.6pt;
     color: var(--ink-faint);
-    margin-bottom: 3mm;
+    margin-bottom: 2mm;
   }
 
   .contact-row {
@@ -99,14 +99,14 @@
     font-weight: 700;
   }
 
-  .header-rule { height: 1.6mm; background: var(--stripes); margin-top: 4mm; }
+  .header-rule { height: 1.6mm; background: var(--stripes); margin-top: 2.6mm; }
 
   /* ---------- Body grid ---------- */
   .body-grid { display: flex; gap: 9mm; flex: 1; min-height: 0; }
-  .col-main { width: 62%; }
-  .col-side { width: 38%; }
+  .col-main { width: 59%; }
+  .col-side { width: 41%; }
 
-  section { margin-bottom: 3.5mm; }
+  section { margin-bottom: 2.8mm; }
 
   .section-head {
     display: flex;
@@ -122,9 +122,9 @@
   .col-main section:nth-of-type(2) { --cat: var(--c-red); }
   .col-main section:nth-of-type(3) { --cat: var(--c-orange); }
   .col-side section:nth-of-type(1) { --cat: var(--c-green); }
-  .col-side section:nth-of-type(2) { --cat: var(--c-yellow); }
-  .col-side section:nth-of-type(3) { --cat: var(--c-purple); }
-  .col-side section:nth-of-type(2) .section-num { color: var(--ink); }
+  .col-side section:nth-of-type(3) { --cat: var(--c-yellow); }
+  .col-side section:nth-of-type(4) { --cat: var(--c-purple); }
+  .col-side section:nth-of-type(3) .section-num { color: var(--ink); }
   .section-head { border-bottom: 0.5mm solid var(--cat, var(--rule)); }
 
   .section-title {
@@ -136,7 +136,7 @@
   }
 
   /* ---------- Projects ---------- */
-  .project { margin-bottom: 3.4mm; }
+  .project { margin-bottom: 2.5mm; }
   .project:last-child { margin-bottom: 0; }
 
   .project-head { display: flex; align-items: baseline; justify-content: space-between; gap: 2mm; margin-bottom: 0.6mm; }
@@ -153,7 +153,7 @@
     margin-bottom: 1mm;
   }
 
-  .project-text { font-size: 7.7pt; color: var(--ink); margin-bottom: 1.3mm; }
+  .project-text { font-size: 7.4pt; color: var(--ink); margin-bottom: 1.3mm; }
 
   .project-tags {
     font-family: var(--mono);
@@ -163,7 +163,7 @@
   .project-tags span:not(:last-child)::after { content: " · "; }
 
   /* ---------- Compact list (game design / background) ---------- */
-  .compact-item { margin-bottom: 2.6mm; }
+  .compact-item { margin-bottom: 2.1mm; }
   .compact-item:last-child { margin-bottom: 0; }
 
   .compact-head { display: flex; justify-content: space-between; align-items: baseline; gap: 2mm; }
@@ -174,7 +174,7 @@
 
   .compact-org { font-size: 7.2pt; color: var(--accent); font-weight: 600; margin-top: 0.2mm; }
 
-  .compact-text { font-size: 7.3pt; color: var(--ink-soft); margin-top: 0.5mm; }
+  .compact-text { font-size: 7.1pt; color: var(--ink-soft); margin-top: 0.5mm; }
 
   .compact-link { font-family: var(--mono); font-size: 6.3pt; color: var(--accent); }
 
@@ -255,11 +255,29 @@
 
         <div class="project">
           <div class="project-head">
+            <span class="project-title">Master's Thesis: Relatedness in Single-Player Games</span>
+            <span class="project-link">In progress</span>
+          </div>
+          <p class="project-dek">Bahçeşehir University — advisor: Çakır Aker</p>
+          <p class="project-text">Content analysis of Steam reviews of Coffee Talk, Warhammer 40,000: Boltgun and Baba Is You, coded against Tyack and Wyeth's (2017) three sources of relatedness. LLM annotation following Törnberg (2024), validated against human coding.</p>
+        </div>
+
+        <div class="project">
+          <div class="project-head">
+            <span class="project-title">LLM-Assisted Analysis of Elden Ring Player Reviews</span>
+            <span class="project-link">In progress</span>
+          </div>
+          <p class="project-dek">Publication supervisor: Barbaros Bostan</p>
+          <p class="project-text">Why players keep returning to a game that often frustrates them. Codebook based on Fan's (2026) "ordeal pleasure"; LLM coding validated against human coders; includes quitting players.</p>
+        </div>
+
+        <div class="project">
+          <div class="project-head">
             <span class="project-title">Time Perception Research Assistant</span>
             <span class="project-link">Sep 2023 – Sep 2025</span>
           </div>
           <p class="project-dek">University of Tehran — NBIC Research Institute</p>
-          <p class="project-text">Task design, EEG and behavioral data collection, and modeling for interval-discrimination and equisection experiments (Prof. Grondin, Prof. Dehaqani). Built a Raspberry Pi device delivering synchronized haptic, audio, and visual stimuli.</p>
+          <p class="project-text">Task design, EEG/behavioral data collection and modeling for interval-discrimination and equisection experiments (Prof. Grondin, Prof. Dehaqani). Built a Raspberry Pi stimulus device (haptic, audio, visual).</p>
         </div>
 
         <div class="project">
@@ -267,7 +285,7 @@
             <span class="project-title">Steam Reviews Qualitative Coding Tool</span>
             <span class="project-link">steam-review-coding-tool.vercel.app</span>
           </div>
-          <p class="project-text">Qualitative coding tool with AI-assisted tagging: AI code suggestions constrained to a researcher's codebook via structured outputs; human-in-the-loop acceptance; agreement with human coders measured via Cohen's kappa. Local-first architecture — Postgres-in-WebAssembly, no server-side database.</p>
+          <p class="project-text">Qualitative coding tool: AI code suggestions constrained to the researcher's codebook, accepted by a human, with Cohen's kappa against human coders. Local-first — Postgres-in-WebAssembly, no server-side database.</p>
           <p class="project-tags"><span>Next.js</span><span>PGlite</span><span>OpenAI Structured Outputs</span></p>
         </div>
 
@@ -275,7 +293,7 @@
           <div class="compact-head">
             <span class="compact-title">Other research projects</span>
           </div>
-          <p class="compact-text">Brain tumor MRI classification (CNN) · Hippocampal pyramidal cell re-simulation with bifurcation analysis · Interactive Hodgkin–Huxley / voltage-clamp explorer · LIF, FitzHugh–Nagumo, Ferguson–Campbell simulations · Reward-driven attention model (Neuromatch Academy)</p>
+          <p class="compact-text">Brain tumor MRI classification (CNN) · Hippocampal cell re-simulation · Hodgkin–Huxley explorer · LIF, FitzHugh–Nagumo, Ferguson–Campbell simulations · Reward-driven attention model (Neuromatch)</p>
         </div>
       </section>
 
@@ -291,6 +309,13 @@
             <span class="compact-when">Oct 2025 – Present</span>
           </div>
           <p class="compact-org">Bahçeşehir University, Istanbul</p>
+        </div>
+
+        <div class="compact-item">
+          <div class="compact-head">
+            <span class="compact-title">Lonely</span>
+          </div>
+          <p class="compact-text">Short pixel-art game about loneliness; solo project, about ten minutes long. LÖVE / Lua, PICO-8 palette, all music and sound generated in code. Browser version coming soon.</p>
         </div>
 
         <div class="compact-item">
@@ -318,28 +343,6 @@
         </div>
       </section>
 
-      <section>
-        <div class="section-head">
-          <span class="section-num">03</span>
-          <h2 class="section-title">Software</h2>
-        </div>
-
-        <div class="project">
-          <div class="project-head">
-            <span class="project-title">Agentic PR Reviewer</span>
-            <span class="project-link">github.com/arianniakan/Agentic-PR-reviewer</span>
-          </div>
-          <p class="project-text">LLM agent that posts review comments for standard issues or pages Slack for critical vulnerabilities. Live-streamed reasoning over a hand-rolled NDJSON protocol; 8-fixture eval harness passing 8/8.</p>
-        </div>
-
-        <div class="project">
-          <div class="project-head">
-            <span class="project-title">Knowledge App</span>
-            <span class="project-link">knowledge-app-vert.vercel.app</span>
-          </div>
-          <p class="project-text">Retrieval-augmented chat over PDFs, websites, and YouTube — reranked retrieval, per-user namespacing, GitHub OAuth, rate limiting. Eval harness: 100% retrieval hit-rate and answer correctness on the demo set.</p>
-        </div>
-      </section>
 
     </div>
 
@@ -347,26 +350,47 @@
 
       <section>
         <div class="section-head">
-          <span class="section-num">04</span>
+          <span class="section-num">03</span>
           <h2 class="section-title">Teaching &amp; Supervision</h2>
         </div>
 
         <div class="bg-item">
           <p class="bg-role">Summer Internship Supervisor</p>
           <p class="bg-org-when"><span class="org">Univ. of Tehran — NBIC Institute</span> · Jul–Sep 2024</p>
-          <p class="bg-text">Supervised three interns on the time-perception research line.</p>
+          <p class="bg-text">Supervised three interns on time-perception research.</p>
         </div>
 
         <div class="bg-item">
           <p class="bg-role">Course Content Author</p>
           <p class="bg-org-when"><span class="org">Quera</span> · Jun–Sep 2024</p>
-          <p class="bg-text">NLP course textbook, exercises, projects; contest questions.</p>
+          <p class="bg-text">NLP course materials; contest questions.</p>
         </div>
 
         <div class="bg-item">
           <p class="bg-role">Teaching Assistant</p>
           <p class="bg-org-when"><span class="org">Univ. of Tehran</span></p>
           <p class="bg-text">Digital Systems Design &amp; Logic Gates (Prof. Navabi); Computer Architecture Lab (Prof. Safari).</p>
+        </div>
+      </section>
+
+      <section style="--cat: var(--c-orange)">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <h2 class="section-title">Software</h2>
+        </div>
+
+        <div class="compact-item">
+          <div class="compact-head">
+            <span class="compact-title">Agentic PR Reviewer</span>
+          </div>
+          <p class="compact-text">GitHub PR review agent; evals passing 8/8.</p>
+        </div>
+
+        <div class="compact-item">
+          <div class="compact-head">
+            <span class="compact-title">Knowledge App</span>
+          </div>
+          <p class="compact-text">RAG chat over PDFs, sites and YouTube.</p>
         </div>
       </section>
 
@@ -420,7 +444,7 @@
         </div>
         <div class="skill-group">
           <p class="skill-label">Languages</p>
-          <p class="skill-value">Persian (native) · English (TOEFL 114) · French (beginner)</p>
+          <p class="skill-value">Persian (native) · English (TOEFL 114)</p>
         </div>
 
         <div class="award-box">🥈 <b>Silver medal</b>, Domestic Olympiad on Astronomy &amp; Astrophysics — Iran's National Elites Foundation</div>

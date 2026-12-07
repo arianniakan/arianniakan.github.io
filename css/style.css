@@ -1467,3 +1467,17 @@ body {
 
 /* Game screenshots: same frame as the Yes, Boss! cover (63:50, square, tilted) */
 .box-art--shot img { image-rendering: auto; aspect-ratio: 63 / 50; object-fit: cover; }
+
+/* Disabled link (game not yet playable) */
+.feature-links .link-disabled {
+  display: inline-block;
+  color: #8a8478;
+  border: 2px dashed #b9b2a2;
+  padding: 7px 14px;
+  background: transparent;
+  cursor: not-allowed;
+  font-family: var(--display);
+  font-weight: 600;
+  user-select: none;
+}
+.dispatch-org a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
