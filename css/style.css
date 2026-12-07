@@ -1464,3 +1464,6 @@ body {
   .hero .eyebrow { font-size: 0.5rem; padding: 7px 10px 5px; }
 }
 .letter-drop::first-letter { float: none; font-size: inherit; font-family: inherit; font-weight: inherit; line-height: inherit; padding: 0; color: inherit; }
+
+/* Game screenshots: same frame as the Yes, Boss! cover (63:50, square, tilted) */
+.box-art--shot img { image-rendering: auto; aspect-ratio: 63 / 50; object-fit: cover; }
