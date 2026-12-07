@@ -5,18 +5,21 @@
 <title>Arian Niakan — CV</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Jost:ital,wght@0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
 <style>
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --bg: #f7f3ec;
+    --bg: #f4ecda;
     --bg-raised: #fffdf9;
     --ink: #1b1712;
     --ink-soft: #5c564c;
     --ink-faint: #8a8378;
-    --accent: #c8441f;
+    --accent: #d9362a;
+    --c-red:#e03a2e; --c-orange:#f08a24; --c-yellow:#f6c915; --c-green:#35a15a; --c-blue:#2d6cc4; --c-purple:#7b4aa8;
+    --stripes: linear-gradient(90deg, var(--c-red) 0 20%, var(--c-orange) 20% 40%, var(--c-yellow) 40% 60%, var(--c-green) 60% 80%, var(--c-blue) 80% 100%);
+    --display: 'Jost', 'Futura', sans-serif;
     --accent-soft: #f0dccf;
     --rule: #ddd5c6;
     --serif: 'Fraunces', Georgia, serif;
@@ -34,25 +37,32 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  .page { width: 210mm; height: 297mm; padding: 14mm 15mm 11mm; display: flex; flex-direction: column; }
+  .page { position: relative; width: 210mm; height: 297mm; padding: 16mm 15mm 11mm; display: flex; flex-direction: column; }
 
   a { color: inherit; text-decoration: none; }
 
+  .page::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4.5mm; background: var(--stripes); }
+
   /* ---------- Header ---------- */
-  header { margin-bottom: 6mm; }
+  header { margin-bottom: 4.5mm; }
 
   .eyebrow {
     font-family: var(--mono);
     font-size: 6.6pt;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 2mm;
+    color: var(--ink);
+    background: #c8ccd2;
+    display: inline-block;
+    padding: 1mm 2.4mm;
+    margin-bottom: 2.6mm;
   }
 
   h1 {
-    font-family: var(--serif);
-    font-weight: 700;
+    font-family: var(--display);
+    font-weight: 800;
+    font-style: italic;
+    text-transform: uppercase;
     font-size: 27pt;
     line-height: 1;
     letter-spacing: -0.01em;
@@ -89,14 +99,14 @@
     font-weight: 700;
   }
 
-  .header-rule { height: 1px; background: var(--ink); margin-top: 4mm; }
+  .header-rule { height: 1.6mm; background: var(--stripes); margin-top: 4mm; }
 
   /* ---------- Body grid ---------- */
   .body-grid { display: flex; gap: 9mm; flex: 1; min-height: 0; }
   .col-main { width: 62%; }
   .col-side { width: 38%; }
 
-  section { margin-bottom: 4.6mm; }
+  section { margin-bottom: 3.5mm; }
 
   .section-head {
     display: flex;
@@ -107,11 +117,21 @@
     padding-bottom: 1.2mm;
   }
 
-  .section-num { font-family: var(--mono); font-size: 6.8pt; color: var(--accent); }
+  .section-num { font-family: var(--mono); font-weight: 700; font-size: 6.6pt; color: #fff; background: var(--cat, var(--ink)); padding: 0.5mm 1.8mm; }
+  .col-main section:nth-of-type(1) { --cat: var(--c-blue); }
+  .col-main section:nth-of-type(2) { --cat: var(--c-red); }
+  .col-main section:nth-of-type(3) { --cat: var(--c-orange); }
+  .col-side section:nth-of-type(1) { --cat: var(--c-green); }
+  .col-side section:nth-of-type(2) { --cat: var(--c-yellow); }
+  .col-side section:nth-of-type(3) { --cat: var(--c-purple); }
+  .col-side section:nth-of-type(2) .section-num { color: var(--ink); }
+  .section-head { border-bottom: 0.5mm solid var(--cat, var(--rule)); }
 
   .section-title {
-    font-family: var(--serif);
-    font-weight: 600;
+    font-family: var(--display);
+    font-weight: 800;
+    font-style: italic;
+    text-transform: uppercase;
     font-size: 10.5pt;
   }
 
@@ -182,8 +202,8 @@
   .award-box {
     border: 0.4pt solid var(--rule);
     background: var(--bg-raised);
-    padding: 2mm 2.4mm;
-    font-size: 6.9pt;
+    padding: 1.6mm 2.2mm;
+    font-size: 6.6pt;
     color: var(--ink-soft);
     margin-top: 1mm;
   }
@@ -192,8 +212,9 @@
   /* ---------- Footer ---------- */
   footer {
     margin-top: auto;
-    padding-top: 3mm;
-    border-top: 1px solid var(--rule);
+    padding-top: 2.4mm;
+    border-top: 1.6mm solid transparent;
+    border-image: var(--stripes) 1;
     display: flex;
     justify-content: space-between;
     align-items: baseline;
@@ -209,9 +230,9 @@
 <div class="page">
 
   <header>
-    <p class="eyebrow">Résumé — Portfolio Vol. 01</p>
+    <p class="eyebrow">Résumé — Portfolio Vol. 02</p>
     <h1>Arian Niakan</h1>
-    <p class="dek">AI engineer and game designer with a background in Electrical Engineering and Cognitive Neuroscience research.</p>
+    <p class="dek">Game design master's student and researcher, working toward a PhD in games research.</p>
     <p class="meta">Istanbul, Turkey — Game Design MA @ Bahçeşehir University — formerly Electrical Engineering @ University of Tehran</p>
     <div class="contact-row">
       <span>arianniakan1@gmail.com</span>
@@ -229,27 +250,16 @@
       <section>
         <div class="section-head">
           <span class="section-num">01</span>
-          <h2 class="section-title">Work — AI Engineering</h2>
+          <h2 class="section-title">Research</h2>
         </div>
 
         <div class="project">
           <div class="project-head">
-            <span class="project-title">Agentic PR Reviewer</span>
-            <span class="project-link">github.com/arianniakan/Agentic-PR-reviewer</span>
+            <span class="project-title">Time Perception Research Assistant</span>
+            <span class="project-link">Sep 2023 – Sep 2025</span>
           </div>
-          <p class="project-dek">AI code review agent for GitHub PRs.</p>
-          <p class="project-text">LLM agent with two tools: posts review comments for standard issues, or pages Slack directly for critical vulnerabilities (hardcoded secrets, injection, RCE). Streams live via a hand-rolled NDJSON protocol; locked in with an 8-fixture eval harness passing 8/8.</p>
-          <p class="project-tags"><span>Next.js</span><span>Vercel AI SDK</span><span>Octokit</span><span>Slack API</span></p>
-        </div>
-
-        <div class="project">
-          <div class="project-head">
-            <span class="project-title">Knowledge App</span>
-            <span class="project-link">knowledge-app-vert.vercel.app</span>
-          </div>
-          <p class="project-dek">RAG chat app with citations.</p>
-          <p class="project-text">Retrieval-augmented chat over PDFs, websites, and YouTube — reranked retrieval, per-user namespacing, GitHub OAuth, rate limiting, automatic inactive-data cleanup. Eval harness scores 100% retrieval hit-rate and 100% answer correctness on the demo set.</p>
-          <p class="project-tags"><span>Next.js</span><span>Pinecone</span><span>Upstash Redis</span><span>Auth.js</span></p>
+          <p class="project-dek">University of Tehran — NBIC Research Institute</p>
+          <p class="project-text">Task design, EEG and behavioral data collection, and modeling for interval-discrimination and equisection experiments (Prof. Grondin, Prof. Dehaqani). Built a Raspberry Pi device delivering synchronized haptic, audio, and visual stimuli.</p>
         </div>
 
         <div class="project">
@@ -257,16 +267,22 @@
             <span class="project-title">Steam Reviews Qualitative Coding Tool</span>
             <span class="project-link">steam-review-coding-tool.vercel.app</span>
           </div>
-          <p class="project-dek">Qualitative coding tool for Steam reviews with AI-assisted tagging.</p>
-          <p class="project-text">AI code suggestions constrained to a researcher's codebook via structured outputs; human-in-the-loop acceptance; agreement with human coders measured via Cohen's kappa. Local-first architecture — Postgres-in-WebAssembly, no server-side database.</p>
+          <p class="project-text">Qualitative coding tool with AI-assisted tagging: AI code suggestions constrained to a researcher's codebook via structured outputs; human-in-the-loop acceptance; agreement with human coders measured via Cohen's kappa. Local-first architecture — Postgres-in-WebAssembly, no server-side database.</p>
           <p class="project-tags"><span>Next.js</span><span>PGlite</span><span>OpenAI Structured Outputs</span></p>
+        </div>
+
+        <div class="compact-item">
+          <div class="compact-head">
+            <span class="compact-title">Other research projects</span>
+          </div>
+          <p class="compact-text">Brain tumor MRI classification (CNN) · Hippocampal pyramidal cell re-simulation with bifurcation analysis · Interactive Hodgkin–Huxley / voltage-clamp explorer · LIF, FitzHugh–Nagumo, Ferguson–Campbell simulations · Reward-driven attention model (Neuromatch Academy)</p>
         </div>
       </section>
 
       <section>
         <div class="section-head">
           <span class="section-num">02</span>
-          <h2 class="section-title">Game Design</h2>
+          <h2 class="section-title">Games</h2>
         </div>
 
         <div class="compact-item">
@@ -302,20 +318,62 @@
         </div>
       </section>
 
+      <section>
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <h2 class="section-title">Software</h2>
+        </div>
+
+        <div class="project">
+          <div class="project-head">
+            <span class="project-title">Agentic PR Reviewer</span>
+            <span class="project-link">github.com/arianniakan/Agentic-PR-reviewer</span>
+          </div>
+          <p class="project-text">LLM agent that posts review comments for standard issues or pages Slack for critical vulnerabilities. Live-streamed reasoning over a hand-rolled NDJSON protocol; 8-fixture eval harness passing 8/8.</p>
+        </div>
+
+        <div class="project">
+          <div class="project-head">
+            <span class="project-title">Knowledge App</span>
+            <span class="project-link">knowledge-app-vert.vercel.app</span>
+          </div>
+          <p class="project-text">Retrieval-augmented chat over PDFs, websites, and YouTube — reranked retrieval, per-user namespacing, GitHub OAuth, rate limiting. Eval harness: 100% retrieval hit-rate and answer correctness on the demo set.</p>
+        </div>
+      </section>
+
     </div>
 
     <div class="col-side">
 
       <section>
         <div class="section-head">
-          <span class="section-num">03</span>
-          <h2 class="section-title">Background</h2>
+          <span class="section-num">04</span>
+          <h2 class="section-title">Teaching &amp; Supervision</h2>
         </div>
 
         <div class="bg-item">
-          <p class="bg-role">Time Perception Research Assistant</p>
-          <p class="bg-org-when"><span class="org">Univ. of Tehran — NBIC Institute</span> · 2023–2025</p>
-          <p class="bg-text">EEG/behavioral data; built a Raspberry Pi stimulus-delivery device for timing experiments.</p>
+          <p class="bg-role">Summer Internship Supervisor</p>
+          <p class="bg-org-when"><span class="org">Univ. of Tehran — NBIC Institute</span> · Jul–Sep 2024</p>
+          <p class="bg-text">Supervised three interns on the time-perception research line.</p>
+        </div>
+
+        <div class="bg-item">
+          <p class="bg-role">Course Content Author</p>
+          <p class="bg-org-when"><span class="org">Quera</span> · Jun–Sep 2024</p>
+          <p class="bg-text">NLP course textbook, exercises, projects; contest questions.</p>
+        </div>
+
+        <div class="bg-item">
+          <p class="bg-role">Teaching Assistant</p>
+          <p class="bg-org-when"><span class="org">Univ. of Tehran</span></p>
+          <p class="bg-text">Digital Systems Design &amp; Logic Gates (Prof. Navabi); Computer Architecture Lab (Prof. Safari).</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <span class="section-num">05</span>
+          <h2 class="section-title">Engineering</h2>
         </div>
 
         <div class="bg-item">
@@ -326,54 +384,43 @@
         <div class="bg-item">
           <p class="bg-role">FPGA Engineer — Custom RISC-V (SAYAC)</p>
           <p class="bg-org-when"><span class="org">Univ. of Tehran</span> · 2022–2023</p>
-          <p class="bg-text">FPGA implementation for prototyping and side-channel security testing.</p>
         </div>
 
         <div class="bg-item">
           <p class="bg-role">Hardware Design Engineering Intern</p>
           <p class="bg-org-when"><span class="org">CROUSE PJS Co.</span> · Aug–Sep 2022</p>
         </div>
-
-        <div class="bg-item">
-          <p class="bg-role">Data Science Team Member</p>
-          <p class="bg-org-when"><span class="org">Quera</span> · Jun–Sep 2024</p>
-        </div>
-
-        <div class="bg-item">
-          <p class="bg-role">Teaching Assistant</p>
-          <p class="bg-org-when"><span class="org">Univ. of Tehran</span> — Digital Systems &amp; Computer Architecture</p>
-        </div>
       </section>
 
       <section>
         <div class="section-head">
-          <span class="section-num">04</span>
+          <span class="section-num">06</span>
           <h2 class="section-title">Skills &amp; Education</h2>
         </div>
 
         <div class="skill-group">
-          <p class="skill-label">AI &amp; Fullstack</p>
-          <p class="skill-value">Next.js, React, TypeScript, Vercel AI SDK, RAG/evals, Python (TensorFlow, PyTorch)</p>
+          <p class="skill-label">Research &amp; Data</p>
+          <p class="skill-value">Study design, EEG/behavioral data, MATLAB, statistics, qualitative coding</p>
         </div>
         <div class="skill-group">
           <p class="skill-label">Game Development</p>
           <p class="skill-value">Unity (C#), Godot, LÖVE &amp; PICO-8 (Lua)</p>
         </div>
         <div class="skill-group">
+          <p class="skill-label">Software &amp; AI</p>
+          <p class="skill-value">Next.js, React, TypeScript, Python, RAG/evals; Copilot, Claude Code, Gemini, GPT</p>
+        </div>
+        <div class="skill-group">
           <p class="skill-label">Hardware &amp; Embedded</p>
           <p class="skill-value">Verilog/VHDL/SystemC, FPGA (Altera, Xilinx Zynq), C/C++</p>
         </div>
         <div class="skill-group">
-          <p class="skill-label">AI-Assisted Workflow</p>
-          <p class="skill-value">GitHub Copilot, Claude Code, Gemini, GPT</p>
-        </div>
-        <div class="skill-group">
           <p class="skill-label">Education</p>
-          <p class="skill-value">MA Game Design, Bahçeşehir University (2025–present)<br>BSc Electrical Engineering, University of Tehran (2019–2024)</p>
+          <p class="skill-value">MA Game Design, Bahçeşehir Univ. (2025–present)<br>BSc Electrical Eng., Univ. of Tehran (2019–2024)</p>
         </div>
         <div class="skill-group">
           <p class="skill-label">Languages</p>
-          <p class="skill-value">Persian (native) · English (fluent, TOEFL 114) · French (beginner)</p>
+          <p class="skill-value">Persian (native) · English (TOEFL 114) · French (beginner)</p>
         </div>
 
         <div class="award-box">🥈 <b>Silver medal</b>, Domestic Olympiad on Astronomy &amp; Astrophysics — Iran's National Elites Foundation</div>

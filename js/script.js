@@ -87,7 +87,7 @@ revealEls.forEach(el => revealObserver.observe(el));
 
 // ---------- Click bursts ----------
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const BURST_COLORS = ['#c8441f', '#1b1712', '#f0dccf'];
+const BURST_COLORS = ['#e03a2e', '#f08a24', '#f6c915', '#35a15a', '#2d6cc4', '#16120e'];
 
 function burst(x, y) {
   if (reduceMotion) return;
