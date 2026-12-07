@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Jost:ital,wght@0,500;0,700;0,800;1,500;1,700;1,800&family=Press+Start+2P&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=10">
+<link rel="stylesheet" href="css/style.css?v=12">
 </head>
 <body>
 
@@ -67,7 +67,7 @@
 
   <!-- HERO -->
   <section class="hero">
-    <p class="eyebrow">Portfolio Catalogue — Vol. 02</p>
+    <p class="eyebrow"><span class="nw">Portfolio Catalogue —</span> <span class="nw">Issue No. 1 · 9 September 2001</span></p>
     <h1 class="hero-title">Arian&nbsp;Niakan</h1>
     <p class="hero-dek">Game design master's student and researcher,<br class="br-desktop"> working toward a PhD in games research.</p>
     <p class="hero-meta">Istanbul, Turkey — Game Design MA @ Bahçeşehir University — formerly Electrical Engineering @ University of Tehran</p>
@@ -164,7 +164,7 @@
       <div class="feature-body">
         <h3 class="feature-title">Steam Reviews Qualitative Coding Tool</h3>
         <p class="feature-dek">A qualitative coding tool for Steam reviews, with AI-assisted tagging measured against a human coder.</p>
-        <p class="feature-text">A research tool for qualitative game-studies analysis: ingest Steam reviews, build a codebook, tag text spans by hand, and get AI-suggested codes constrained — via structured outputs with a schema enum — to only the codes that actually exist in the codebook. Nothing is written until a researcher explicitly accepts a suggestion, through the same code path a human tag uses. A reliability dashboard then reports Cohen's kappa between the human and AI coders, validated against a hand-computed textbook example before being trusted. The headline architectural bet: there's no server-side database at all — every visitor runs Postgres-in-WebAssembly (PGlite) locally, persisted to IndexedDB, sidestepping multi-user auth entirely. Hardening included a real race condition (two near-simultaneous "accept suggestion" clicks colliding on a SELECT-then-INSERT), reproduced and fixed with an atomic upsert, plus per-IP rate limiting on the AI routes.</p>
+        <p class="feature-text">A research tool for qualitative game-studies analysis: ingest Steam reviews, build a codebook, tag text by hand, and get AI-suggested codes limited to the codes in the codebook. Nothing is saved until a researcher accepts a suggestion. A reliability dashboard reports Cohen's kappa between human and AI coders. There is no server-side database: Postgres runs in the browser (PGlite, WebAssembly).</p>
         <ul class="feature-tags">
           <li>Next.js</li><li>PGlite (Postgres/WASM)</li><li>OpenAI Structured Outputs</li><li>Upstash Redis</li>
         </ul>
@@ -177,13 +177,7 @@
 
     <div class="side-projects">
       <h4>Other research projects</h4>
-      <ul class="side-list">
-        <li>Brain tumor classification from MRI images using a convolutional neural network</li>
-        <li>Re-simulation of a two-compartment hippocampal pyramidal cell model, with bifurcation-diagram analysis in XPP Auto</li>
-        <li>An interactive explorer for classic neural models and experiments (Hodgkin–Huxley, voltage clamp) with live parameter sliders</li>
-        <li>Simulations of the LIF, FitzHugh–Nagumo, and Ferguson–Campbell models</li>
-        <li>Reward-driven attention modeling — team project, Neuromatch Academy Computational Neuroscience summer school</li>
-      </ul>
+      <p class="other-research">Brain tumor MRI classification (CNN) · Hippocampal pyramidal cell model re-simulation · Hodgkin–Huxley and voltage-clamp explorer · LIF, FitzHugh–Nagumo and Ferguson–Campbell simulations · Reward-driven attention model (Neuromatch Academy). Details available on request.</p>
     </div>
   </section>
 
@@ -306,7 +300,7 @@
         <div class="dispatch-body">
           <h3>Summer Internship Supervisor</h3>
           <p class="dispatch-org">University of Tehran — NBIC Research Institute</p>
-          <p>Planned and supervised three interns continuing the time-perception research line in Prof. Dehaqani's lab.</p>
+          <p>Planned and supervised three interns continuing the time-perception research line in Prof. Dehaqani's lab. Introduced them to concepts in cognitive psychology and to the research process of asking questions and finding answers within a chosen topic. Supported them in reading and summarizing papers, finding material, and working out how to use it in our work, then taught them to build experimental tasks the way I had. About seven to eight months after the internship, before leaving the lab, I handed the project off to one of the interns.</p>
         </div>
       </li>
       <li class="dispatch">
@@ -314,7 +308,7 @@
         <div class="dispatch-body">
           <h3>Course Content Author, Data Science Team</h3>
           <p class="dispatch-org">Quera — Online Programming Skill Assessment</p>
-          <p>Wrote an NLP course's textbook, instructions, exercises, and course projects, plus contest questions built from public and crawled data for data science contests.</p>
+          <p>As part of Quera's data science team, wrote an NLP course's textbook, instructions, exercises, and course projects, plus contest questions built from public and crawled data for data science contests.</p>
         </div>
       </li>
       <li class="dispatch">
@@ -322,7 +316,7 @@
         <div class="dispatch-body">
           <h3>Teaching Assistant, Digital Systems Design &amp; Logic Gates</h3>
           <p class="dispatch-org">University of Tehran — Prof. Zainalabedin Navabi</p>
-          <p>Teaching assistant on the course project.</p>
+          <p>Reviewed and graded students' course projects and several homework assignments, and designed the homework assignments. Supported students with questions about the course and gave further explanation of material they needed after the fact.</p>
         </div>
       </li>
       <li class="dispatch">
@@ -330,7 +324,7 @@
         <div class="dispatch-body">
           <h3>Teaching Assistant, Computer Architecture Lab</h3>
           <p class="dispatch-org">University of Tehran — Prof. Saeed Safari</p>
-          <p>Teaching assistant in the Computer Architecture Lab.</p>
+          <p>Ran the lab sessions on my assigned day, together with one other teaching assistant: supervised the whole session, explained that day's project or experiment, and supported students throughout. Evaluated and scored students' work with feedback, and created quizzes and tests.</p>
         </div>
       </li>
     </ul>
@@ -349,7 +343,7 @@
       <div class="feature-body">
         <h3 class="feature-title">Agentic PR Reviewer</h3>
         <p class="feature-dek">AI code review agent for GitHub PRs.</p>
-        <p class="feature-text">A Next.js app that hands a real GitHub PR diff to an LLM equipped with two tools: post an actionable review comment for ordinary issues, or bypass GitHub entirely and page a human over Slack for critical vulnerabilities (hardcoded secrets, injection, auth bypass, RCE). The frontend streams the agent's reasoning live via a hand-rolled newline-delimited-JSON protocol — an actual line-by-line activity feed, not a fake spinner. Verified against a purpose-built testbed repo with planted SQL-injection, hardcoded-key, and off-by-one bugs, then locked in with an 8-fixture eval harness that still passes 8/8 in dry-run mode. Along the way: root-caused a 403 on posting PR comments to GitHub's PR-comment endpoints actually being Issues-API permissions under the hood, and fixed an ESM/CJS interop break in Octokit by converting to a lazy dynamic import.</p>
+        <p class="feature-text">A Next.js app that gives a GitHub PR diff to an LLM with two tools: post a review comment for ordinary issues, or page a human over Slack for critical vulnerabilities. The agent's reasoning streams live to the frontend. Checked against a testbed repo with planted bugs and an 8-fixture eval harness (8/8 passing).</p>
         <ul class="feature-tags">
           <li>Next.js</li><li>Vercel AI SDK</li><li>Octokit</li><li>Slack API</li><li>Eval harness</li>
         </ul>
@@ -365,7 +359,7 @@
       <div class="feature-body">
         <h3 class="feature-title">Knowledge App</h3>
         <p class="feature-dek">RAG chat app with citations.</p>
-        <p class="feature-text">A retrieval-augmented chat app: add sources, ask questions, get answers cited from the exact chunks that were retrieved and reranked — not text the model was merely asked to cite. Per-user data is hard-isolated by namespace across Pinecone and Redis, gated behind GitHub OAuth, rate-limited against abuse, and automatically wiped after 7 days of inactivity via a Vercel Cron job. An automated eval harness scores retrieval hit-rate and LLM-judged answer correctness at 100% (6/6) on the seeded demo set. Shipping it surfaced a real production debugging streak: a Vercel 4.5MB body-limit 413 that crashed the client instead of erroring cleanly, a <code>DOMMatrix is not defined</code> failure traced to a native dependency invisible to Vercel's file tracer, a second near-identical crash in the PDF worker's dynamic import, and a self-caught OAuth regression where re-pasting env vars silently overwrote production GitHub credentials with local-dev ones — caught and fixed in the same session.</p>
+        <p class="feature-text">A retrieval-augmented chat app: add sources, ask questions, and get answers cited from the retrieved and reranked chunks. Per-user data is isolated by namespace, behind GitHub OAuth, rate-limited, and deleted after 7 days of inactivity. An eval harness scores 100% (6/6) on retrieval hit-rate and answer correctness on the demo set.</p>
         <ul class="feature-tags">
           <li>Next.js</li><li>Pinecone</li><li>Upstash Redis</li><li>Auth.js</li><li>Vercel Cron</li>
         </ul>

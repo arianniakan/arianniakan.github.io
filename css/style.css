@@ -1481,3 +1481,6 @@ body {
   user-select: none;
 }
 .dispatch-org a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+.eyebrow .nw { white-space: nowrap; }
+.other-research { margin: 0; font-size: 0.95rem; line-height: 1.6; color: var(--ink-soft, inherit); max-width: 70ch; }

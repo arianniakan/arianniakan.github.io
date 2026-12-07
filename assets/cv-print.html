@@ -118,13 +118,11 @@
   }
 
   .section-num { font-family: var(--mono); font-weight: 700; font-size: 6.6pt; color: #fff; background: var(--cat, var(--ink)); padding: 0.5mm 1.8mm; }
-  .col-main section:nth-of-type(1) { --cat: var(--c-blue); }
-  .col-main section:nth-of-type(2) { --cat: var(--c-red); }
+  .col-main section:nth-of-type(1) { --cat: var(--c-red); }
+  .col-main section:nth-of-type(2) { --cat: var(--c-blue); }
   .col-main section:nth-of-type(3) { --cat: var(--c-orange); }
   .col-side section:nth-of-type(1) { --cat: var(--c-green); }
-  .col-side section:nth-of-type(3) { --cat: var(--c-yellow); }
-  .col-side section:nth-of-type(4) { --cat: var(--c-purple); }
-  .col-side section:nth-of-type(3) .section-num { color: var(--ink); }
+  .col-side section:nth-of-type(2) { --cat: var(--c-purple); }
   .section-head { border-bottom: 0.5mm solid var(--cat, var(--rule)); }
 
   .section-title {
@@ -230,7 +228,7 @@
 <div class="page">
 
   <header>
-    <p class="eyebrow">Résumé — Portfolio Vol. 02</p>
+    <p class="eyebrow">Curriculum Vitae — Issue No. 1 · 9 September 2001</p>
     <h1>Arian Niakan</h1>
     <p class="dek">Game design master's student and researcher, working toward a PhD in games research.</p>
     <p class="meta">Istanbul, Turkey — Game Design MA @ Bahçeşehir University — formerly Electrical Engineering @ University of Tehran</p>
@@ -238,7 +236,6 @@
       <span>arianniakan1@gmail.com</span>
       <span>linkedin.com/in/arian-niakan-b16794186</span>
       <span>github.com/arianniakan</span>
-      <span>wild-hair-pirates.itch.io</span>
       <span class="site-link">arianniakan.github.io ↗</span>
     </div>
     <div class="header-rule"></div>
@@ -250,6 +247,30 @@
       <section>
         <div class="section-head">
           <span class="section-num">01</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="project">
+          <div class="project-head">
+            <span class="project-title">MA, Game Design</span>
+            <span class="project-link">Oct 2025 – Present</span>
+          </div>
+          <p class="project-dek">Bahçeşehir University, Istanbul</p>
+          <p class="project-text">Thesis on relatedness in single-player games (see Research). Advisor: Çakır Aker.</p>
+        </div>
+
+        <div class="project">
+          <div class="project-head">
+            <span class="project-title">BSc, Electrical Engineering</span>
+            <span class="project-link">2019 – 2024</span>
+          </div>
+          <p class="project-dek">University of Tehran</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <span class="section-num">02</span>
           <h2 class="section-title">Research</h2>
         </div>
 
@@ -259,16 +280,16 @@
             <span class="project-link">In progress</span>
           </div>
           <p class="project-dek">Bahçeşehir University — advisor: Çakır Aker</p>
-          <p class="project-text">Content analysis of Steam reviews of Coffee Talk, Warhammer 40,000: Boltgun and Baba Is You, coded against Tyack and Wyeth's (2017) three sources of relatedness. LLM annotation following Törnberg (2024), validated against human coding.</p>
+          <p class="project-text">Content analysis of Steam reviews of three single-player games (Coffee Talk, Warhammer 40,000: Boltgun, Baba Is You), selected from 36 candidates and coded deductively against Tyack and Wyeth's (2017) three sources of relatedness. Annotation by a large language model following Törnberg (2024), validated against human coding with Cohen's kappa.</p>
         </div>
 
         <div class="project">
           <div class="project-head">
-            <span class="project-title">LLM-Assisted Analysis of Elden Ring Player Reviews</span>
+            <span class="project-title">What Makes Souls-like Games Engaging? An LLM-Assisted Analysis of Elden Ring Player Reviews</span>
             <span class="project-link">In progress</span>
           </div>
           <p class="project-dek">Publication supervisor: Barbaros Bostan</p>
-          <p class="project-text">Why players keep returning to a game that often frustrates them. Codebook based on Fan's (2026) "ordeal pleasure"; LLM coding validated against human coders; includes quitting players.</p>
+          <p class="project-text">Study of why players keep returning to a game that often frustrates them. Theory-based codebook (topic, experience and design codes) built on Fan's (2026) account of "ordeal pleasure" and Petralito et al. (2017); LLM coding validated against human coders on a held-out set. Includes frustrated and quitting players.</p>
         </div>
 
         <div class="project">
@@ -277,72 +298,46 @@
             <span class="project-link">Sep 2023 – Sep 2025</span>
           </div>
           <p class="project-dek">University of Tehran — NBIC Research Institute</p>
-          <p class="project-text">Task design, EEG/behavioral data collection and modeling for interval-discrimination and equisection experiments (Prof. Grondin, Prof. Dehaqani). Built a Raspberry Pi stimulus device (haptic, audio, visual).</p>
+          <p class="project-text">Task design, EEG and behavioral data collection, and modeling for interval-discrimination and equisection experiments, with the teams of Prof. Simon Grondin and Prof. Mohammad-Reza A. Dehaqani. Built a Raspberry Pi controller delivering synchronized haptic, audio and visual stimuli for the lab's timing tasks.</p>
         </div>
 
         <div class="project">
           <div class="project-head">
-            <span class="project-title">Steam Reviews Qualitative Coding Tool</span>
-            <span class="project-link">steam-review-coding-tool.vercel.app</span>
+            <span class="project-title">Hardware Security &amp; Encryption Researcher</span>
+            <span class="project-link">Jul 2023 – May 2024</span>
           </div>
-          <p class="project-text">Qualitative coding tool: AI code suggestions constrained to the researcher's codebook, accepted by a human, with Cohen's kappa against human coders. Local-first — Postgres-in-WebAssembly, no server-side database.</p>
-          <p class="project-tags"><span>Next.js</span><span>PGlite</span><span>OpenAI Structured Outputs</span></p>
+          <p class="project-dek">University of Tehran — Prof. Z. Navabi and Prof. S. Safari's team</p>
+          <p class="project-text">Encryption and cryptography for a custom SoC.</p>
         </div>
 
         <div class="compact-item">
           <div class="compact-head">
             <span class="compact-title">Other research projects</span>
           </div>
-          <p class="compact-text">Brain tumor MRI classification (CNN) · Hippocampal cell re-simulation · Hodgkin–Huxley explorer · LIF, FitzHugh–Nagumo, Ferguson–Campbell simulations · Reward-driven attention model (Neuromatch)</p>
+          <p class="compact-text">Brain tumor MRI classification (CNN) · Hippocampal pyramidal cell re-simulation · Hodgkin–Huxley and voltage-clamp explorer · LIF, FitzHugh–Nagumo and Ferguson–Campbell simulations · Reward-driven attention model (Neuromatch Academy). Details available on request.</p>
         </div>
       </section>
+
 
       <section>
         <div class="section-head">
-          <span class="section-num">02</span>
-          <h2 class="section-title">Games</h2>
+          <span class="section-num">03</span>
+          <h2 class="section-title">Experience</h2>
         </div>
 
-        <div class="compact-item">
-          <div class="compact-head">
-            <span class="compact-title">Master's in Game Design</span>
-            <span class="compact-when">Oct 2025 – Present</span>
-          </div>
-          <p class="compact-org">Bahçeşehir University, Istanbul</p>
+        <div class="bg-item">
+          <p class="bg-role">FPGA Engineer — Custom RISC-V (SAYAC)</p>
+          <p class="bg-org-when"><span class="org">Univ. of Tehran</span> · Oct 2022 – Aug 2023</p>
         </div>
-
-        <div class="compact-item">
-          <div class="compact-head">
-            <span class="compact-title">Lonely</span>
-          </div>
-          <p class="compact-text">Short pixel-art game about loneliness. Solo project — code, art, music and sound — about ten minutes long. LÖVE / Lua. Browser version coming soon.</p>
+        <div class="bg-item">
+          <p class="bg-role">Hardware Design Engineering Intern</p>
+          <p class="bg-org-when"><span class="org">CROUSE PJS Co.</span> · Aug–Sep 2022</p>
         </div>
-
-        <div class="compact-item">
-          <div class="compact-head">
-            <span class="compact-title">Yes, Boss!</span>
-            <span class="compact-link">wild-hair-pirates.itch.io/yes-boss</span>
-          </div>
-          <p class="compact-text">Rogue-lite about surviving corporate life, built by a team of two for a game jam. PICO-8 / Lua.</p>
-        </div>
-
-        <div class="compact-item">
-          <div class="compact-head">
-            <span class="compact-title">Froggy Cafe</span>
-          </div>
-          <p class="compact-text">Deduction game with a procedural puzzle generator and branching narrative. University course project, team of three — LÖVE / Lua.</p>
-        </div>
-
-        <div class="compact-item">
-          <div class="compact-head">
-            <span class="compact-title">Game Designer, Volunteer</span>
-            <span class="compact-when">Jul – Dec 2021</span>
-          </div>
-          <p class="compact-org">GameIn</p>
-          <p class="compact-text">Designed an online competition game simulating an industrial production economy.</p>
+        <div class="bg-item">
+          <p class="bg-role">Game Designer, Volunteer</p>
+          <p class="bg-org-when"><span class="org">GameIn</span> · Jul–Dec 2021</p>
         </div>
       </section>
-
 
     </div>
 
@@ -350,81 +345,42 @@
 
       <section>
         <div class="section-head">
-          <span class="section-num">03</span>
+          <span class="section-num">04</span>
           <h2 class="section-title">Teaching &amp; Supervision</h2>
         </div>
 
         <div class="bg-item">
           <p class="bg-role">Summer Internship Supervisor</p>
-          <p class="bg-org-when"><span class="org">Univ. of Tehran — NBIC Institute</span> · Jul–Sep 2024</p>
-          <p class="bg-text">Supervised three interns on time-perception research.</p>
+          <p class="bg-org-when"><span class="org">Univ. of Tehran — NBIC</span> · Jul–Sep 2024</p>
+          <p class="bg-text">Supervised three interns on the time-perception line: taught cognitive psychology concepts and research method, supported paper reading and summarizing, and taught task design. Handed the project off to one of them ~7–8 months later, before leaving the lab.</p>
         </div>
-
         <div class="bg-item">
           <p class="bg-role">Course Content Author</p>
           <p class="bg-org-when"><span class="org">Quera</span> · Jun–Sep 2024</p>
-          <p class="bg-text">NLP course materials; contest questions.</p>
+          <p class="bg-text">With the data science team, wrote an NLP course's textbook, exercises and projects, and data science contest questions.</p>
         </div>
-
         <div class="bg-item">
-          <p class="bg-role">Teaching Assistant</p>
-          <p class="bg-org-when"><span class="org">Univ. of Tehran</span></p>
-          <p class="bg-text">Digital Systems Design &amp; Logic Gates (Prof. Navabi); Computer Architecture Lab (Prof. Safari).</p>
+          <p class="bg-role">Teaching Assistant, Digital Systems Design &amp; Logic Gates</p>
+          <p class="bg-org-when"><span class="org">Univ. of Tehran</span> · Prof. Navabi</p>
+          <p class="bg-text">Designed and graded homework assignments, reviewed and graded course projects, and answered students' questions and explained course material further when needed.</p>
+        </div>
+        <div class="bg-item">
+          <p class="bg-role">Teaching Assistant, Computer Architecture Lab</p>
+          <p class="bg-org-when"><span class="org">Univ. of Tehran</span> · Prof. Safari</p>
+          <p class="bg-text">Ran the lab on my assigned day with one co-TA: explained the day's experiment, supported students, evaluated and scored their work with feedback, and wrote quizzes and tests.</p>
         </div>
       </section>
 
-      <section style="--cat: var(--c-orange)">
-        <div class="section-head">
-          <span class="section-num">04</span>
-          <h2 class="section-title">Software</h2>
-        </div>
-
-        <div class="compact-item">
-          <div class="compact-head">
-            <span class="compact-title">Agentic PR Reviewer</span>
-          </div>
-          <p class="compact-text">GitHub PR review agent; evals passing 8/8.</p>
-        </div>
-
-        <div class="compact-item">
-          <div class="compact-head">
-            <span class="compact-title">Knowledge App</span>
-          </div>
-          <p class="compact-text">RAG chat over PDFs, sites and YouTube.</p>
-        </div>
-      </section>
 
       <section>
         <div class="section-head">
           <span class="section-num">05</span>
-          <h2 class="section-title">Engineering</h2>
-        </div>
-
-        <div class="bg-item">
-          <p class="bg-role">Hardware Security &amp; Encryption Researcher</p>
-          <p class="bg-org-when"><span class="org">Univ. of Tehran</span> · 2023–2024</p>
-        </div>
-
-        <div class="bg-item">
-          <p class="bg-role">FPGA Engineer — Custom RISC-V (SAYAC)</p>
-          <p class="bg-org-when"><span class="org">Univ. of Tehran</span> · 2022–2023</p>
-        </div>
-
-        <div class="bg-item">
-          <p class="bg-role">Hardware Design Engineering Intern</p>
-          <p class="bg-org-when"><span class="org">CROUSE PJS Co.</span> · Aug–Sep 2022</p>
-        </div>
-      </section>
-
-      <section>
-        <div class="section-head">
-          <span class="section-num">06</span>
-          <h2 class="section-title">Skills &amp; Education</h2>
+          <h2 class="section-title">Skills &amp; Languages</h2>
         </div>
 
         <div class="skill-group">
           <p class="skill-label">Research &amp; Data</p>
-          <p class="skill-value">Study design, EEG/behavioral data, MATLAB, statistics, qualitative coding</p>
+          <p class="skill-value">Study design, EEG/behavioral data, MATLAB, statistics, qualitative coding, LLM-assisted annotation</p>
         </div>
         <div class="skill-group">
           <p class="skill-label">Game Development</p>
@@ -432,22 +388,19 @@
         </div>
         <div class="skill-group">
           <p class="skill-label">Software &amp; AI</p>
-          <p class="skill-value">Next.js, React, TypeScript, Python, RAG/evals; Copilot, Claude Code, Gemini, GPT</p>
+          <p class="skill-value">Python, TypeScript, Next.js, React</p>
         </div>
         <div class="skill-group">
           <p class="skill-label">Hardware &amp; Embedded</p>
           <p class="skill-value">Verilog/VHDL/SystemC, FPGA (Altera, Xilinx Zynq), C/C++</p>
         </div>
         <div class="skill-group">
-          <p class="skill-label">Education</p>
-          <p class="skill-value">MA Game Design, Bahçeşehir Univ. (2025–present)<br>BSc Electrical Eng., Univ. of Tehran (2019–2024)</p>
-        </div>
-        <div class="skill-group">
           <p class="skill-label">Languages</p>
-          <p class="skill-value">Persian (native) · English (TOEFL 114)</p>
+          <p class="skill-value">Persian (native) · English (TOEFL 114: R30 / L30 / S28 / W26)</p>
         </div>
 
         <div class="award-box">🥈 <b>Silver medal</b>, Domestic Olympiad on Astronomy &amp; Astrophysics — Iran's National Elites Foundation</div>
+        <div class="award-box"><b>Games and software projects</b> are presented on my website, arianniakan.github.io.</div>
       </section>
 
     </div>
@@ -455,7 +408,7 @@
 
   <footer>
     <span>Arian Niakan, 2026.</span>
-    <span class="cta">Full portfolio — live demos, code &amp; more → arianniakan.github.io</span>
+    <span class="cta">Games, software &amp; more → arianniakan.github.io</span>
   </footer>
 
 </div>
