@@ -10,7 +10,7 @@
 <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png?v=2">
 <link rel="shortcut icon" href="assets/favicon.ico?v=2">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=2">
-<meta name="theme-color" content="#f7f3ec">
+<meta name="theme-color" content="#140b14">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Arian Niakan — Portfolio">
@@ -25,10 +25,13 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Jost:ital,wght@0,500;0,700;0,800;1,500;1,700;1,800&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,500;1,700;1,800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Press+Start+2P&family=Dela+Gothic+One&family=DotGothic16&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=13">
+<link rel="stylesheet" href="css/manual.css?v=39">
 </head>
 <body>
+
+<a class="skip-link" href="#top">Skip to content</a>
 
 <div class="progress-bar" id="progressBar"></div>
 
@@ -52,56 +55,65 @@
 </header>
 
 <nav class="mobile-nav" id="mobileNav">
-  <a href="#research" data-nav data-mobile-nav><span class="mobile-nav-num">01</span> Research</a>
-  <a href="#play" data-nav data-mobile-nav><span class="mobile-nav-num">02</span> Games</a>
-  <a href="#teaching" data-nav data-mobile-nav><span class="mobile-nav-num">03</span> Teaching &amp; Supervision</a>
-  <a href="#work" data-nav data-mobile-nav><span class="mobile-nav-num">04</span> Software</a>
-  <a href="#engineering" data-nav data-mobile-nav><span class="mobile-nav-num">05</span> Engineering</a>
-  <a href="#index" data-nav data-mobile-nav><span class="mobile-nav-num">06</span> Skills</a>
-  <a href="#contact" data-nav data-mobile-nav><span class="mobile-nav-num">07</span> Contact</a>
+  <a href="#research" data-nav data-mobile-nav>Research</a>
+  <a href="#play" data-nav data-mobile-nav>Games</a>
+  <a href="#teaching" data-nav data-mobile-nav>Teaching &amp; Supervision</a>
+  <a href="#work" data-nav data-mobile-nav>Software</a>
+  <a href="#engineering" data-nav data-mobile-nav>Engineering</a>
+  <a href="#index" data-nav data-mobile-nav>Skills</a>
+  <a href="#contact" data-nav data-mobile-nav>Contact</a>
   <a href="assets/Arian_Niakan_CV.pdf" target="_blank" rel="noopener" class="mobile-nav-cv">Download CV ↓</a>
 </nav>
 <div class="mobile-nav-scrim" id="mobileNavScrim"></div>
 
 <main id="top">
 
-  <!-- HERO -->
-  <section class="hero">
-    <p class="eyebrow"><span class="nw">Issue No. 1 · 9 September 2001</span></p>
-    <h1 class="hero-title">Arian&nbsp;Niakan</h1>
-    <p class="hero-dek">Game design master's student and researcher,<br class="br-desktop"> working toward a PhD in games research.</p>
-    <p class="hero-meta">Istanbul, Turkey — Game Design MA @ Bahçeşehir University — formerly Electrical Engineering @ University of Tehran</p>
+  <!-- HERO: cassette J-card -->
+  <section class="jcard" aria-label="Introduction">
+    <div class="jcard-label">
+      <p class="jcard-mark" aria-hidden="true">A.N.</p>
+      <p class="jcard-kind">Game design<br>Researcher</p>
+      <p class="jcard-jp" lang="ja">ゲームデザイン／研究者</p>
+      <dl class="jcard-lines">
+        <div><dt>Based in</dt><dd>Istanbul, Turkey</dd></div>
+        <div><dt>Studying</dt><dd>Game Design MA, Bahçeşehir University</dd></div>
+        <div><dt>Previously</dt><dd>Electrical Engineering, University of Tehran</dd></div>
+      </dl>
+      <div class="jcard-stamp" aria-hidden="true"><span>A·N</span><small>Game studies</small><small lang="ja">ゲーム研究</small></div>
+    </div>
+    <div class="jcard-bars" aria-hidden="true"></div>
+    <div class="jcard-main">
+      <h1 class="jcard-title"><span>Arian</span> <span>Niakan</span></h1>
+      <p class="jcard-dek">Game design master's student and researcher, working toward a PhD in games research.</p>
+      <p class="jcard-osd" aria-hidden="true">▶ PLAY <span lang="ja">再生</span></p>
+      <p class="jcard-kana" lang="ja" aria-hidden="true">アリアン・ニアカン</p>
+      <p class="jcard-side" lang="ja" title="Beauty will save the world. — Dostoevsky, The Idiot">美は世界を救う</p>
+    </div>
   </section>
 
   <!-- CONTENTS -->
-  <nav class="contents" aria-label="Table of contents">
+  <nav class="contents" aria-label="Table of contents (tracklist)">
     <a href="#research" class="contents-item" data-nav>
-      <span class="contents-num">01</span>
       <span class="contents-label">Research</span>
       <span class="contents-page">Time perception, Steam review studies</span>
     </a>
     <a href="#play" class="contents-item" data-nav>
-      <span class="contents-num">02</span>
       <span class="contents-label">Games</span>
       <span class="contents-page">Games, MA in game design</span>
     </a>
     <a href="#teaching" class="contents-item" data-nav>
-      <span class="contents-num">03</span>
       <span class="contents-label">Teaching &amp; Supervision</span>
       <span class="contents-page">TA, internship supervision, course writing</span>
     </a>
     <a href="#work" class="contents-item" data-nav>
-      <span class="contents-num">04</span>
       <span class="contents-label">Software</span>
       <span class="contents-page">AI engineering projects</span>
     </a>
     <a href="#engineering" class="contents-item" data-nav>
-      <span class="contents-num">05</span>
       <span class="contents-label">Engineering</span>
       <span class="contents-page">Hardware and embedded, 2022–2024</span>
     </a>
     <a href="#index" class="contents-item" data-nav>
-      <span class="contents-num">06</span>
       <span class="contents-label">Skills &amp; Education</span>
       <span class="contents-page">Skills, education, languages</span>
     </a>
@@ -117,15 +129,14 @@
   </section>
 
   <!-- RESEARCH -->
-  <section id="research" class="section">
-    <div class="section-head">
-      <span class="section-num">01</span>
-      <h2 class="section-title">Research</h2>
-      <p class="section-sub">Current studies of Steam player reviews, earlier time perception research, a qualitative coding tool, and computational neuroscience projects.</p>
+  <section id="research" class="section section--manual">
+    <div class="chapter">
+      <h2 class="chapter-title">Research</h2>
     </div>
+    <p class="chapter-sub">Current studies of Steam player reviews, earlier time perception research, a qualitative coding tool, and computational neuroscience projects.</p>
 
     <div class="side-projects" style="margin-top:0; margin-bottom: 8px;">
-      <h4>Current research</h4>
+      <h3>Current research</h3>
     </div>
 
     <ul class="dispatch-list">
@@ -148,7 +159,7 @@
     </ul>
 
     <div class="side-projects" style="margin-top:8px; margin-bottom: 8px;">
-      <h4>Earlier research</h4>
+      <h3>Earlier research</h3>
     </div>
 
     <ul class="dispatch-list">
@@ -162,112 +173,96 @@
       </li>
     </ul>
 
-    <article class="feature">
-      <div class="feature-index">01</div>
-      <div class="feature-body">
-        <h3 class="feature-title">Steam Reviews Qualitative Coding Tool</h3>
-        <p class="feature-dek">A qualitative coding tool for Steam reviews, with AI-assisted tagging measured against a human coder.</p>
-        <p class="feature-text">A research tool for qualitative game-studies analysis: ingest Steam reviews, build a codebook, tag text by hand, and get AI-suggested codes limited to the codes in the codebook. Nothing is saved until a researcher accepts a suggestion. A reliability dashboard reports Cohen's kappa between human and AI coders. There is no server-side database: Postgres runs in the browser (PGlite, WebAssembly).</p>
-        <ul class="feature-tags">
-          <li>Next.js</li><li>PGlite (Postgres/WASM)</li><li>OpenAI Structured Outputs</li><li>Upstash Redis</li>
-        </ul>
-        <div class="feature-links">
-          <a href="https://steam-review-coding-tool.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
-          <a href="https://github.com/arianniakan/Steam_Review_Coding_Tool" target="_blank" rel="noopener">Code ↗</a>
-        </div>
+    <article class="entry entry--wide">
+      <div class="entry-name"><h3>Steam Reviews Qualitative Coding Tool</h3></div>
+      <div class="entry-text">
+        <p class="entry-pitch">A qualitative coding tool for Steam reviews, with AI-assisted tagging measured against a human coder.</p>
+        <p>A research tool for qualitative game-studies analysis: ingest Steam reviews, build a codebook, tag text by hand, and get AI-suggested codes limited to the codes in the codebook. Nothing is saved until a researcher accepts a suggestion. A reliability dashboard reports Cohen's kappa between human and AI coders. There is no server-side database: Postgres runs in the browser (PGlite, WebAssembly).</p>
+      </div>
+      <dl class="stats stats--one"><div><dt>Built with</dt><dd>Next.js · PGlite (Postgres/WASM) · OpenAI Structured Outputs · Upstash Redis</dd></div></dl>
+      <div class="entry-links">
+        <a class="btn" href="https://steam-review-coding-tool.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+        <a class="btn" href="https://github.com/arianniakan/Steam_Review_Coding_Tool" target="_blank" rel="noopener">Code ↗</a>
       </div>
     </article>
 
     <div class="side-projects">
-      <h4>Other research projects</h4>
+      <h3>Other research projects</h3>
       <p class="other-research">Brain tumor MRI classification (CNN) · Hippocampal pyramidal cell model re-simulation · Hodgkin–Huxley and voltage-clamp explorer · LIF, FitzHugh–Nagumo and Ferguson–Campbell simulations · Reward-driven attention model (Neuromatch Academy). Details available on request.</p>
     </div>
   </section>
 
   <!-- PLAY: GAME DESIGN -->
-  <section id="play" class="section">
-    <div class="section-head">
-      <span class="section-num">02</span>
-      <h2 class="section-title">Games</h2>
-      <p class="section-sub">Studying a master's in game design — here are some of my games.</p>
+  <section id="play" class="section section--manual">
+    <div class="chapter">
+      <h2 class="chapter-title">Games</h2>
     </div>
+    <p class="chapter-sub">Studying a master's in game design — here are some of my games.</p>
 
-    <button type="button" class="press-start-btn" id="pressStartBtn">▶ Press Start</button>
+    <button type="button" class="start-btn" id="pressStartBtn">▶ Press Start</button>
 
-    <div class="side-projects" style="margin-top:0; margin-bottom: 44px;">
-      <h4>Games</h4>
-
-      <div class="game-card game-card--art">
-        <figure class="box-art box-art--shot">
-          <img src="assets/lonely-1.jpg" alt="Lonely title screen: the word Lonely in coloured pixel letters on a dark starfield, surrounded by textured pixel-art shapes" width="792" height="629" loading="lazy">
-        </figure>
-        <div class="game-card-body">
-        <div class="game-card-head">
-          <h3>Lonely</h3>
-          <ul class="game-tags">
-            <li>Solo Project</li>
-            <li>~10 min</li>
-            <li>LÖVE · Lua</li>
-          </ul>
+    <div class="jcards">
+      <article class="jc" style="--b1:#eaaf17; --b2:#09bb42; --b3:#2c93d4; --b4:#8a5bd0; --b5:#d01f5a; --g1:#d01f5a; --g2:#2c93d4">
+        <div class="jcard-label">
+          <h3 class="jc-title">Lonely</h3>
+          <p class="jc-pitch">A short pixel-art game about loneliness: the gap between what's inside you and what other people receive from you.</p>
+          <dl class="jcard-lines"><div><dt>Type</dt><dd>Solo project</dd></div><div><dt>Team</dt><dd>1</dd></div><div><dt>Made with</dt><dd>LÖVE · Lua</dd></div><div><dt>Length</dt><dd>~10 min</dd></div></dl>
+          <a class="btn" href="https://wild-hair-pirates.itch.io/lonely" target="_blank" rel="noopener">Play in browser ↗</a>
         </div>
-        <p class="game-pitch">A short pixel-art game about loneliness: the gap between what's inside you and what other people receive from you.</p>
-        <ul class="game-points">
+        <div class="jc-bars" aria-hidden="true"></div>
+        <figure class="jc-shot">
+          <div class="jc-photo"><img src="assets/lonely-1.jpg" alt="Lonely title screen: the word Lonely in coloured pixel letters on a dark starfield, surrounded by textured pixel-art shapes" width="792" height="629" loading="lazy"></div>
+          <figcaption><span>Lonely · Title screen</span><span>◀ Palette from this screen</span></figcaption>
+        </figure>
+        <div class="jc-notes">
+          <h4>Notes</h4>
+          <ul>
           <li>You want to reach other people, but what you send never arrives as what you meant. Maybe the answer isn't out there.</li>
           <li>A solo project: the code, art, music and sound are all my own work.</li>
-        </ul>
-        <div class="feature-links">
-          <a href="https://wild-hair-pirates.itch.io/lonely" target="_blank" rel="noopener">Play in browser ↗</a>
-        </div>
-        </div>
-      </div>
-
-      <div class="game-card game-card--art">
-        <figure class="box-art">
-          <img src="assets/yes-boss-cover.png" alt="Yes, Boss! cover art" width="630" height="500" loading="lazy">
-        </figure>
-        <div class="game-card-body">
-        <div class="game-card-head">
-          <h3>Yes, Boss!</h3>
-          <ul class="game-tags">
-            <li class="game-tag--jam">Game Jam</li>
-            <li>Team of 2</li>
-            <li>PICO-8 · Lua</li>
           </ul>
         </div>
-        <p class="game-pitch">A rogue-lite about surviving corporate life — get fired, update your CV, and re-climb the ladder until you can afford to retire.</p>
-        <ul class="game-points">
-          <li>Designed the full rogue-lite loop: each run starts at a higher salary with harder tasks, with meta-progression carried between jobs through your in-game CV.</li>
-          <li>Made by a team of two under jam constraints — a complete, replayable game.</li>
-        </ul>
-        <div class="feature-links">
-          <a href="https://wild-hair-pirates.itch.io/yes-boss" target="_blank" rel="noopener">Play in browser ↗</a>
+      </article>
+      <article class="jc" style="--b1:#ffa300; --b2:#ff004d; --b3:#ff77a8; --b4:#7e2553; --b5:#29adff; --g1:#ff004d; --g2:#ff77a8">
+        <div class="jcard-label">
+          <h3 class="jc-title">Yes, Boss!</h3>
+          <p class="jc-pitch">A rogue-lite about surviving corporate life — get fired, update your CV, and re-climb the ladder until you can afford to retire.</p>
+          <dl class="jcard-lines"><div><dt>Type</dt><dd>Game jam</dd></div><div><dt>Team</dt><dd>2</dd></div><div><dt>Made with</dt><dd>PICO-8 · Lua</dd></div><div><dt>Play</dt><dd>In browser</dd></div></dl>
+          <a class="btn" href="https://wild-hair-pirates.itch.io/yes-boss" target="_blank" rel="noopener">Play in browser ↗</a>
         </div>
-        </div>
-      </div>
-
-      <div class="game-card game-card--art">
-        <figure class="box-art box-art--shot">
-          <img src="assets/froggy-cafe-1.jpg" alt="Froggy Cafe: a frog customer in a blue shirt at the cafe counter, with a patience bar and funds counter in the corner" width="792" height="629" loading="lazy">
+        <div class="jc-bars" aria-hidden="true"></div>
+        <figure class="jc-shot jc-shot--pixel">
+          <div class="jc-photo"><img src="assets/yes-boss-cover.png" alt="Yes, Boss! cover art" width="792" height="629" loading="lazy"></div>
+          <figcaption><span>Yes, Boss! · Cover art</span><span>◀ Palette from this screen</span></figcaption>
         </figure>
-        <div class="game-card-body">
-        <div class="game-card-head">
-          <h3>Froggy Cafe</h3>
-          <ul class="game-tags">
-            <li class="game-tag--course">Course Project</li>
-            <li>Team of 3</li>
-            <li>LÖVE · Lua</li>
+        <div class="jc-notes">
+          <h4>Notes</h4>
+          <ul>
+          <li>Each run starts at a higher salary with harder tasks, and meta-progression carries between jobs through your in-game CV.</li>
+          <li>I designed the full rogue-lite loop. Made by a team of two under jam constraints — a complete, replayable game.</li>
           </ul>
         </div>
-        <p class="game-pitch">A deduction game: run a cafe in a politically charged swamp, figure out each customer's faction, and seat them so the place doesn't get trashed.</p>
-        <ul class="game-points">
-          <li>Procedural puzzle generator — three deduction archetypes composed from faction/feature combinations, so every customer is a fresh logic puzzle.</li>
-          <li>9-day branching narrative with persistent consequences: seating choices can radicalize or save a neutral youth, trigger turf wars, or broker peace. Save slots, economy, and reputation systems.</li>
-        </ul>
-        <div class="feature-links">
-          <a href="https://drive.google.com/drive/folders/1_nYEO2grCD4mlRgOrEWZgYkTi0a9-DWY" target="_blank" rel="noopener">Watch gameplay demo ↗</a>
+      </article>
+      <article class="jc" style="--b1:#e8c46a; --b2:#a8b84a; --b3:#3fae9a; --b4:#4aa3d8; --b5:#3a62b0; --g1:#4aa3d8; --g2:#a8b84a">
+        <div class="jcard-label">
+          <h3 class="jc-title">Froggy Cafe</h3>
+          <p class="jc-pitch">A deduction game: run a cafe in a politically charged swamp, figure out each customer's faction, and seat them so the place doesn't get trashed.</p>
+          <dl class="jcard-lines"><div><dt>Type</dt><dd>Course project</dd></div><div><dt>Team</dt><dd>3</dd></div><div><dt>Made with</dt><dd>LÖVE · Lua</dd></div><div><dt>Play</dt><dd>Gameplay demo</dd></div></dl>
+          <a class="btn" href="https://drive.google.com/drive/folders/1_nYEO2grCD4mlRgOrEWZgYkTi0a9-DWY" target="_blank" rel="noopener">Watch gameplay demo ↗</a>
         </div>
+        <div class="jc-bars" aria-hidden="true"></div>
+        <figure class="jc-shot">
+          <div class="jc-photo"><img src="assets/froggy-cafe-1.jpg" alt="Froggy Cafe: a frog customer in a blue shirt at the cafe counter, with a patience bar and funds counter in the corner" width="792" height="629" loading="lazy"></div>
+          <figcaption><span>Froggy Cafe · At the counter</span><span>◀ Palette from this screen</span></figcaption>
+        </figure>
+        <div class="jc-notes">
+          <h4>Notes</h4>
+          <ul>
+          <li>Seating choices can radicalize or save a neutral youth, trigger turf wars, or broker peace.</li>
+          <li>Procedural puzzle generator: three deduction archetypes composed from faction/feature combinations, so every customer is a fresh logic puzzle.</li>
+          <li>9-day branching narrative with persistent consequences. Save slots, economy, and reputation systems.</li>
+          </ul>
         </div>
-      </div>
+      </article>
     </div>
 
     <ul class="dispatch-list">
@@ -290,12 +285,11 @@
   </section>
 
   <!-- TEACHING & SUPERVISION -->
-  <section id="teaching" class="section">
-    <div class="section-head">
-      <span class="section-num">03</span>
-      <h2 class="section-title">Teaching &amp; Supervision</h2>
-      <p class="section-sub">Teaching assistant, internship supervisor, and course content author.</p>
+  <section id="teaching" class="section section--manual">
+    <div class="chapter">
+      <h2 class="chapter-title">Teaching &amp; Supervision</h2>
     </div>
+    <p class="chapter-sub">Teaching assistant, internship supervisor, and course content author.</p>
 
     <ul class="dispatch-list">
       <li class="dispatch">
@@ -334,52 +328,44 @@
   </section>
 
   <!-- SOFTWARE PROJECTS -->
-  <section id="work" class="section">
-    <div class="section-head">
-      <span class="section-num">04</span>
-      <h2 class="section-title">Software</h2>
-      <p class="section-sub">Two AI engineering projects.</p>
+  <section id="work" class="section section--manual">
+    <div class="chapter">
+      <h2 class="chapter-title">Software</h2>
     </div>
+    <p class="chapter-sub">Two AI engineering projects.</p>
 
-    <article class="feature">
-      <div class="feature-index">01</div>
-      <div class="feature-body">
-        <h3 class="feature-title">Agentic PR Reviewer</h3>
-        <p class="feature-dek">AI code review agent for GitHub PRs.</p>
-        <p class="feature-text">A Next.js app that gives a GitHub PR diff to an LLM with two tools: post a review comment for ordinary issues, or page a human over Slack for critical vulnerabilities. The agent's reasoning streams live to the frontend. Checked against a testbed repo with planted bugs and an 8-fixture eval harness (8/8 passing).</p>
-        <ul class="feature-tags">
-          <li>Next.js</li><li>Vercel AI SDK</li><li>Octokit</li><li>Slack API</li><li>Eval harness</li>
-        </ul>
-        <div class="feature-links">
-          <a href="https://github.com/arianniakan/Agentic-PR-reviewer" target="_blank" rel="noopener">App repo ↗</a>
-          <a href="https://github.com/arianniakan/pr-reviewer-testbed" target="_blank" rel="noopener">Testbed repo ↗</a>
-        </div>
+    <article class="entry entry--wide">
+      <div class="entry-name"><h3>Agentic PR Reviewer</h3></div>
+      <div class="entry-text">
+        <p class="entry-pitch">AI code review agent for GitHub PRs.</p>
+        <p>A Next.js app that gives a GitHub PR diff to an LLM with two tools: post a review comment for ordinary issues, or page a human over Slack for critical vulnerabilities. The agent's reasoning streams live to the frontend. Checked against a testbed repo with planted bugs and an 8-fixture eval harness (8/8 passing).</p>
+      </div>
+      <dl class="stats stats--one"><div><dt>Built with</dt><dd>Next.js · Vercel AI SDK · Octokit · Slack API · Eval harness</dd></div></dl>
+      <div class="entry-links">
+        <a class="btn" href="https://github.com/arianniakan/Agentic-PR-reviewer" target="_blank" rel="noopener">App repo ↗</a>
+        <a class="btn" href="https://github.com/arianniakan/pr-reviewer-testbed" target="_blank" rel="noopener">Testbed repo ↗</a>
       </div>
     </article>
 
-    <article class="feature feature--alt">
-      <div class="feature-index">02</div>
-      <div class="feature-body">
-        <h3 class="feature-title">Knowledge App</h3>
-        <p class="feature-dek">RAG chat app with citations.</p>
-        <p class="feature-text">A retrieval-augmented chat app: add sources, ask questions, and get answers cited from the retrieved and reranked chunks. Per-user data is isolated by namespace, behind GitHub OAuth, rate-limited, and deleted after 7 days of inactivity. An eval harness scores 100% (6/6) on retrieval hit-rate and answer correctness on the demo set.</p>
-        <ul class="feature-tags">
-          <li>Next.js</li><li>Pinecone</li><li>Upstash Redis</li><li>Auth.js</li><li>Vercel Cron</li>
-        </ul>
-        <div class="feature-links">
-          <a href="https://knowledge-app-vert.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
-        </div>
+    <article class="entry entry--wide">
+      <div class="entry-name"><h3>Knowledge App</h3></div>
+      <div class="entry-text">
+        <p class="entry-pitch">RAG chat app with citations.</p>
+        <p>A retrieval-augmented chat app: add sources, ask questions, and get answers cited from the retrieved and reranked chunks. Per-user data is isolated by namespace, behind GitHub OAuth, rate-limited, and deleted after 7 days of inactivity. An eval harness scores 100% (6/6) on retrieval hit-rate and answer correctness on the demo set.</p>
+      </div>
+      <dl class="stats stats--one"><div><dt>Built with</dt><dd>Next.js · Pinecone · Upstash Redis · Auth.js · Vercel Cron</dd></div></dl>
+      <div class="entry-links">
+        <a class="btn" href="https://knowledge-app-vert.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
       </div>
     </article>
   </section>
 
   <!-- ENGINEERING BACKGROUND -->
-  <section id="engineering" class="section">
-    <div class="section-head">
-      <span class="section-num">05</span>
-      <h2 class="section-title">Engineering Background</h2>
-      <p class="section-sub">Hardware and embedded systems work, 2022–2024.</p>
+  <section id="engineering" class="section section--manual">
+    <div class="chapter">
+      <h2 class="chapter-title">Engineering Background</h2>
     </div>
+    <p class="chapter-sub">Hardware and embedded systems work, 2022–2024.</p>
 
     <ul class="dispatch-list">
       <li class="dispatch">
@@ -410,41 +396,40 @@
   </section>
 
   <!-- INDEX: SKILLS -->
-  <section id="index" class="section">
-    <div class="section-head">
-      <span class="section-num">06</span>
-      <h2 class="section-title">Skills &amp; Education</h2>
-      <p class="section-sub">Skills, education, and languages.</p>
+  <section id="index" class="section section--manual">
+    <div class="chapter">
+      <h2 class="chapter-title">Skills &amp; Education</h2>
     </div>
+    <p class="chapter-sub">Skills, education, and languages.</p>
 
     <div class="index-grid">
       <div class="index-col">
-        <h4>Research &amp; Data</h4>
+        <h3>Research &amp; Data</h3>
         <p>Study and task design, data collection (EEG, behavioral) · MATLAB, EEG &amp; signal processing · Probability &amp; statistics, computational modeling · Qualitative coding and inter-rater reliability</p>
       </div>
       <div class="index-col">
-        <h4>Game Development</h4>
+        <h3>Game Development</h3>
         <p>Unity (C#) · Godot (GDScript / C#) · LÖVE &amp; PICO-8 (Lua) · Gameplay prototyping, rapid iteration, game-feel tuning · Systems &amp; economy design</p>
       </div>
       <div class="index-col">
-        <h4>Software &amp; AI</h4>
+        <h3>Software &amp; AI</h3>
         <p>Next.js, React, TypeScript · Vercel AI SDK · Retrieval-augmented generation, evals · Python (TensorFlow, PyTorch, scikit-learn, Pandas, NumPy, Django) · Daily use of GitHub Copilot, Claude Code, Gemini, and GPT for prototyping, refactoring, and debugging</p>
       </div>
       <div class="index-col">
-        <h4>Hardware &amp; Embedded Systems</h4>
+        <h3>Hardware &amp; Embedded Systems</h3>
         <p>Verilog / SystemVerilog, VHDL, SystemC · FPGA on Altera &amp; Xilinx Zynq SoC (ModelSim, Vivado, Quartus) · C/C++ (OOP, CUDA) · Raspberry Pi &amp; custom peripherals</p>
       </div>
       <div class="index-col">
-        <h4>Languages</h4>
+        <h3>Languages</h3>
         <p>Persian — native · English — fluent (TOEFL 114: R30 / L30 / S28 / W26)</p>
       </div>
       <div class="index-col">
-        <h4>Education</h4>
+        <h3>Education</h3>
         <p>MA Game Design, Bahçeşehir University (2025–present)<br>BSc Electrical Engineering (Digital Systems), University of Tehran (2019–2024)</p>
       </div>
     </div>
 
-    <p class="award">🥈 Silver medal, Domestic Olympiad on Astronomy &amp; Astrophysics — Iran's National Elites Foundation</p>
+    <p class="award"><span>Award</span><b>Silver medal, Domestic Olympiad on Astronomy &amp; Astrophysics — Iran's National Elites Foundation</b></p>
   </section>
 
   <!-- CONTACT -->
@@ -480,6 +465,6 @@
   </div>
 </div>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=6"></script>
 </body>
 </html>
